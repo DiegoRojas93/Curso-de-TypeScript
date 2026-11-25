@@ -20,6 +20,9 @@
     "declaration": false,
     "declarationMap": false,
 
+    "moduleResolution": "bundler",
+    "erasableSyntaxOnly": false,
+
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
