@@ -31,3 +31,5 @@ namespace Person {
 const p1: Person.PersonI = Person.getPerson()
 
 console.log( p1 );
+
+export {};
