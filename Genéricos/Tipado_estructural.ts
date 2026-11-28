@@ -1,4 +1,4 @@
-import type { Villian } from "./Interfaces/Hero universe.js";
+import type { Hero, Villian } from "./Interfaces/index.js";
 import { returnDatumArrow } from "./Modulos/Generics.js";
 
 const Deadpool = {
